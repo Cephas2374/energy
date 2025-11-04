@@ -1,0 +1,16 @@
+[general]
+name=SmartDownloader
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Authenticate, filter municipal datasets, and load them directly into QGIS.
+about=SmartDownloader lets users sign in/up, search Gemeinden & Gemarkungen with autocomplete, choose datasets, and add them to QGIS.
+version=0.0.6
+author=die STEG Stadtentwicklung GmbH
+email=bisimwamwim@gmail.com
+repository=https://github.com/die-STEG/energy_plugin/
+homepage=https://gisworld-tech.com/
+category=Plugins
+icon=resources/icon.png
+experimental=True
+deprecated=False
+
